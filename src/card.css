@@ -1,0 +1,67 @@
+.card {
+    margin-top: 200px;
+    width: 500px;
+    height: 575px;
+    background-color: rgb(242, 242, 242);
+    box-shadow: 5px black;
+    border-radius: 30px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1)
+}
+
+.val {
+    text-align: center;
+}
+
+input {
+    padding: 15px;
+    border: 5px;
+    border-radius: 5px;
+    margin-left: 5px;
+    padding-right: 150px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    background-color: rgb(227, 227, 233);
+}
+
+label {
+    display: flex;
+}
+
+h3 {
+    text-align: center;
+    margin-left: auto;
+}
+
+.btn-sub {
+    margin-left: -55px;
+    background-color: blue;
+    color: white;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-back {
+    margin-left: 30px;
+    background-color: brown;
+    color: white;
+    border: none;
+}
+
+.btn-sub:hover {
+    background-color: rgb(25, 25, 132);
+}
+
+.btn-back:hover {
+    background-color: rgb(226, 14, 14);
+}
+
+input::placeholder {
+    font-size: 15px;
+    color: rgb(91, 88, 88)
+}
+
+body {
+    margin-top: 0%;
+    margin-top: 0px;
+}
